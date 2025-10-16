@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نموذج تسجيل</title>
+</head>
+<body>
+    <h1>نموذج تسجيل البيانات</h1>
+    <form action="submit.php" method="POST">
+        <label for="firstName">الاسم الأول:</label>
+        <input type="text" id="firstName" name="firstName" required><br><br>
+
+        <label for="lastName">الاسم الأخير:</label>
+        <input type="text" id="lastName" name="lastName" required><br><br>
+
+        <label for="email">البريد الإلكتروني:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="degree">الدرجة العلمية:</label>
+        <select id="degree" name="degree">
+            <option value="بكالوريوس">بكالوريوس</option>
+            <option value="ماجستير">ماجستير</option>
+            <option value="دكتوراه">دكتوراه</option>
+        </select><br><br>
+
+        <button type="submit">إرسال</button>
+    </form>
+</body>
+</html>
